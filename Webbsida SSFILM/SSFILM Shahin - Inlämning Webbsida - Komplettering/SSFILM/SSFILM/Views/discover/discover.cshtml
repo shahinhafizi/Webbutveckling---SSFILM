@@ -1,0 +1,95 @@
+﻿
+@{
+    ViewBag.Title = ">Sign up SSFILM";
+    Layout = "_Layout";
+}
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <title>Discover - SSFILM</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/discover.css" />
+</head>
+
+<body>
+    <header class="siteHeader">
+        <h1 class="logo">SSFILM</h1>
+        <nav class="main-nav">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <a asp-controller="login" asp-action="login">Login</a>
+            <a asp-controller="signup" asp-action="signup">Sign up</a>
+        </nav>
+    </header>
+    
+    <section class="search">
+        <input type="search" id="searchInput" placeholder="Search movies...">
+        <button id="searchButton">Search</button>
+    </section>
+    
+    <!-- Filterbar för att sortera filmer -->
+    <section class="filter-bar">
+        <form id="filterForm">
+            <!-- Genre filter -->
+            <label for="genre">Genre:</label>
+            <select id="genre" name="genre">
+                <option value="">Alla</option>
+                <option value="28">Action</option>
+                <option value="35">Komedi</option>
+                <option value="18">Drama</option>
+                <option value="878">Sci-Fi</option>
+                <option value="27">Skräck</option>
+                <option value="10749">Romantik</option>
+                <option value="53">Thriller</option>
+                <option value="16">Animation</option>
+            </select>
+
+            <!-- År filter -->
+            <label for="year">År:</label>
+            <select id="year" name="year">
+                <option value="">Alla</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="2020">2020</option>
+            </select>
+
+            <!-- Status filter -->
+            <label for="sortBy">Sortera:</label>
+            <select id="sortBy" name="sortBy">
+                <option value="popularity.desc">Populärast</option>
+                <option value="vote_average.desc">Högst betyg</option>
+                <option value="release_date.desc">Nyast</option>
+                <option value="release_date.asc">Äldst</option>
+            </select>
+
+            <!-- Knapp för att filtrera -->
+            <button type="submit">Filtrera</button>
+            <button type="button" id="resetBtn">Återställ</button>
+        </form>
+    </section>
+
+    <!-- Gå till nästa sida funktioner -->
+    <section class="pagination">
+        <button id="prevPage" disabled>← Föregående</button>
+        <span id="pageInfo">Sida <strong id="currentPage">1</strong></span>
+        <button id="nextPage">Nästa →</button>
+    </section>
+
+    <!-- Discover content -->
+    <section class="discover-content">
+        <section class="discover-section">
+            <h2 id="sectionTitle">Trending Now</h2>
+            <div class="movie-grid" id="movieGrid">
+                <!-- Filmer laddas här via JavaScript -->
+            </div>
+        </section>
+    </section>
+
+    <img src="~/bilder/ssfilmsbild.png" alt="Film" class="bild">
+    
+    <script src="~/js/discover.js"></script>
+</body>
+</html>

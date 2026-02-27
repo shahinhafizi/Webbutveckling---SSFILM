@@ -1,0 +1,42 @@
+﻿API och Externa Tjänster
+The Movie Database (TMDb). (u.å.). API documentation. https://developer.themoviedb.org/docs
+
+ASP.NET Core och Entity Framework
+Microsoft. (u.å.). ASP.NET Core MVC overview. Microsoft Learn. https://learn.microsoft.com/en-us/aspnet/core/mvc/overview
+Microsoft. (u.å.). Entity Framework Core. Microsoft Learn. https://learn.microsoft.com/en-us/ef/core/
+Microsoft. (u.å.). Relationships in Entity Framework Core. Microsoft Learn. https://learn.microsoft.com/en-us/ef/core/modeling/relationships
+Microsoft. (u.å.). Session and state management in ASP.NET Core. Microsoft Learn. https://learn.microsoft.com/en-us/aspnet/core/fundamentals/app-state
+Microsoft. (u.å.). SaveChanges in EF Core. Microsoft Learn. https://learn.microsoft.com/en-us/ef/core/saving/basic
+Microsoft. (u.å.). Razor syntax reference. https://learn.microsoft.com/en-us/aspnet/core/mvc/views/razor
+Microsoft. (u.å.). Entity Framework Core - Include.  https://learn.microsoft.com/en-us/ef/core/querying/related-data/eager
+Microsoft. (u.å.). ASP.NET Core MVC overview. https://learn.microsoft.com/en-us/aspnet/core/mvc/overview
+
+JavaScript och Web APIs
+Mozilla. (u.å.). Fetch API. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
+Mozilla. (u.å.). Document Object Model (DOM). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+Mozilla. (u.å.). DOMContentLoaded event. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event
+Mozilla. (u.å.). Fetch API. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
+Säkerhet
+OWASP Foundation. (u.å.). Cross Site Scripting (XSS) prevention cheat sheet. https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html
+
+CSS och Responsiv Design
+Mozilla. (u.å.). CSS Grid Layout. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
+Mozilla. (u.å.). Using media queries. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries
+
+Kursmaterial
+Högskolan Väst. (2025). CRUD med Entity Framework [Kursmaterial, Canvas]. Högskolan Väst.
+Högskolan Väst. (2025). Kom igång med Entity Framework [Kursmaterial, Canvas]. Högskolan Väst.
+Högskolan Väst. (2025). Rensa i nytt MVC-projekt [Kursmaterial, Canvas]. Högskolan Väst.
+Högskolan Väst. (2025). Skapa ett ASP.NET Core MVC-projekt [Kursmaterial, Canvas]. Högskolan Väst.
+Högskolan Väst. (2025). Skapa nya MVC-filer [Kursmaterial, Canvas]. Högskolan Väst.
+
+AI-Verktyg
+OpenAI. (2025). ChatGPT (GPT-5) [Large language model]. OpenAI. https://chat.openai.com/  
+
+Användning av AI(Chat-GPT) 
+
+-Koden körs inte, vad för fel finns det i denna kodstycke?
+-Varför ändras inte min logo i signup.css? 
+-Varför laddas min databas inte upp, jag har följt varje instruktion som finns från instruktionerna?
+-Jag har ändrat på min css kod men inget har förändrats när jag har startat min webbsida varför?

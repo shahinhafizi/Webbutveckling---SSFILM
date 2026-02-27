@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Sign up SSFILM";
+}
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/signup.css" />
+</head>
+
+<body>
+<header class="siteHeader">
+    <h1 class="logo">SSFILM</h1>
+    <nav class="navigationsignup">
+        <a asp-controller="Home" asp-action="Index">Home</a>
+        <a asp-controller="Login" asp-action="Login">Login</a>
+    </nav>
+</header>
+
+<section class="search">
+    <input type="search" id="searchInput" placeholder="Search the website">
+    <button id="searchButton">Search</button>
+</section>
+
+@* Visa felmeddelande om det finns *@
+@if (ViewBag.Error != null)
+{
+    <div class="error-message">
+        <p> @ViewBag.Error</p>
+    </div>
+}
+
+@* 
+    Razor Form: Skickar POST till SignupController
+    CREATE-operation när formuläret skickas
+*@
+<div id="signUppFormOg"> 
+<form method="post" asp-controller="Signup" asp-action="Signup" class="signuppform">
+    <label for="email">Email</label><br>
+    <input type="email" name="email" id="email" placeholder="Type your email" required><br>
+    
+    <label for="username">Username</label><br>
+    <input type="text" name="username" id="username" placeholder="Type your username" required><br>
+    
+    <label for="password">Password</label><br>
+    <input type="password" name="password" id="password" placeholder="Type your password" required><br>
+    
+    <label for="repeatPassword">Repeat your password</label><br>
+    <input type="password" name="repeatPassword" id="repeatPassword" placeholder="Repeat password" required><br>
+    
+    <button type="submit" id="signupbutton">Press to sign up</button>
+</form>
+</div>
+
+<img src="~/bilder/ssfilmsbild.png" alt="Film" class="bild">
+</body>
+</html>

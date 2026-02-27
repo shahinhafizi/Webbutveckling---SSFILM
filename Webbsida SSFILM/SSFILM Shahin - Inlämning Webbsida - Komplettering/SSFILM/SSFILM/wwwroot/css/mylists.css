@@ -1,0 +1,195 @@
+﻿/* mylists.css - Styling för Mina Listor-sidan */
+
+.siteHeader nav {
+    display: flex;
+    gap: 16px;
+}
+
+.siteHeader nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.siteHeader nav a:hover {
+    color: var(--accent);
+}
+
+/* Main container */
+.mylists-container {
+    width: 71.2rem;
+    margin: 20px auto;
+    padding: 20px;
+    background: var(--panel);
+    border-radius: 8px;
+}
+
+.mylists-container h1 {
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* List sections */
+.list-section {
+    margin-bottom: 40px;
+}
+
+.list-section:last-of-type {
+    margin-bottom: 20px;
+}
+
+.list-section h2 {
+    color: var(--text);
+    margin-bottom: 16px;
+    font-size: 22px;
+}
+
+/* Movie grid */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+/* Movie cards */
+.movie-card {
+    background: var(--bg);
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    color: var(--text);
+    transition: transform 0.2s ease-in-out;
+    border: 2px solid transparent;
+}
+
+.movie-card:hover {
+    transform: scale(1.02);
+    border-color: var(--accent);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.movie-card h3 {
+    font-size: 0.95rem;
+    margin: 6px 0;
+    color: var(--text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.movie-info {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+/* Remove button */
+.remove-btn {
+    margin-top: 8px;
+    padding: 6px 12px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+
+.remove-btn:hover {
+    opacity: 0.8;
+}
+
+/* Empty state message */
+.empty-message {
+    color: var(--muted);
+    font-size: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Back button */
+.back-button {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.back-button a {
+    padding: 12px 24px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    transition: opacity 0.2s;
+}
+
+.back-button a:hover {
+    opacity: 0.9;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+    .siteHeader,
+    .mylists-container {
+        width: 90%;
+        max-width: 900px;
+    }
+
+    .siteHeader {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .siteHeader nav {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .siteHeader,
+    .mylists-container {
+        width: 100%;
+    }
+
+    .mylists-container {
+        padding: 15px;
+    }
+
+    .mylists-container h1 {
+        font-size: 24px;
+    }
+
+    .list-section h2 {
+        font-size: 20px;
+    }
+
+    .movie-grid {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        gap: 12px;
+    }
+
+    .movie-card img {
+        height: 180px;
+    }
+
+    .siteHeader nav {
+        gap: 10px;
+    }
+
+    .siteHeader nav a {
+        font-size: 14px;
+    }
+}

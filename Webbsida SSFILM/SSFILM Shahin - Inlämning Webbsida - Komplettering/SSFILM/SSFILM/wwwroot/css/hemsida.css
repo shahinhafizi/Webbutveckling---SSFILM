@@ -1,0 +1,39 @@
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--accent);
+}
+
+.main-nav a {
+    color: var(--muted);
+    margin-left: 12px;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    color: var(--accent);
+}
+
+.infoomhemsida {
+    background: var(--panel);
+    padding: 30px;
+    width: 71.2rem;
+    margin: auto;
+    border-radius: 6px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#discover {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+#discover:hover {
+    opacity: 0.9;
+}

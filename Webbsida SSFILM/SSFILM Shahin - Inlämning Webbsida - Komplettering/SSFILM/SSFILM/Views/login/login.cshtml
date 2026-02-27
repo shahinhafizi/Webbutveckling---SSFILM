@@ -1,0 +1,45 @@
+﻿@{
+    ViewBag.Title = "Login SSFILM";
+    Layout = "_Layout";
+}
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <title>Login SSfilms</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/login.css" />
+</head>
+
+<body>
+<header class="siteHeader">
+    <h1 class="logo">SSFILM</h1>
+    <nav class="navigationlogin">
+        <a asp-controller="Home" asp-action="Index">Home</a>
+        <a asp-controller="signup" asp-action="signup">Sign up</a>
+    </nav>
+</header>
+<section class="search">
+    <input type="search" id="searchInput" placeholder="Search the webiste">
+    <button id="searchButton">Search</button>
+</section>
+<!-- Loginformuläret -->
+<div class="loginform">
+    <!-- Input för email/username --> 
+    <label id="emaillabel" for="email">Email/Username</label><br>
+    <input type="text" name="Email" placeholder="Type your Email or Username" id="email"><br>
+    <!-- Input för password -->
+    <label for="password">Password</label><br>
+    <input type="password" placeholder="Type your Password" id="password"><br>
+    <!-- Button som startar loginfunktionen i js -->
+    <button id="loginbutton">Press to login</button>
+</div>
+<script>
+
+        </script>
+<img src="~/bilder/ssfilmsbild.png" alt="Film"
+     class="bild">
+<script src="~/js/site.js" asp-append-version="true"></script>
+</body>
+</html>

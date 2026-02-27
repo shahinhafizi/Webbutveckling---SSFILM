@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Home Page SSFILM";
+}
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <title>Min Filmsida Startsida</title>
+    <!-- Länkar till gemensam och specifik CSS för startsidan -->
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/hemsida.css" />
+</head>
+
+<body>
+<!-- Logo och navigeringsmeny -->
+<header class="siteHeader">
+    <h1 class="logo">SSFILM</h1>
+    <nav class="main-nav">
+        <!-- ASP.NET TagHelpers som genererar rätt länk -->
+        <a asp-controller="Home" asp-action="Index">Home</a>
+        <a asp-controller="login" asp-action="login">Login</a>
+        <a asp-controller="signup" asp-action="signup">Sign up</a>
+    </nav>
+</header>
+<!-- Sökfält -->
+<section class="search">
+    <input type="search" id="searchInput" placeholder="Search the website">
+    <button id="searchButton">Search</button>
+</section>
+<!-- Huvudtext och länk till discover -->
+<main class="infoomhemsida">
+    <h1>Welcome to your personal TV-show/movie collection</h1>
+    <p>Create lists with your favorite TV-shows and movies. Browse through new titles and see what other people
+        recommend.</p>
+    <!-- Länk till Discover innehållet-->
+    <a asp-controller="discover" asp-action="discover" id="discover">Discover</a>
+</main>
+<img src="~/bilder/ssfilmsbild.png" alt="Film"
+     class="bild">
+<script src="~/js/site.js"></script>
+</body>
+
+</html>

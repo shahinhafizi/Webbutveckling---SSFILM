@@ -1,0 +1,194 @@
+﻿@{
+    ViewData["Title"] = "Mina Filmlistor";
+}
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <title>Mina Listor - SSFILM</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/mylists.css" />
+</head>
+<body>
+    <header class="siteHeader">
+        <h1 class="logo">SSFILM</h1>
+        <nav>
+            <a asp-controller="loggedin" asp-action="loggedin">Discover</a>
+            <a asp-controller="Home" asp-action="Index">Log out</a>
+        </nav>
+    </header>
+
+    <main class="mylists-container">
+        <!--
+            Visar användarnamn från ViewBag
+        -->
+        <h1>@ViewBag.Username's Filmlistor från Databasen</h1>
+
+        <!--
+            FAVORITER-SEKTION
+            Visar filmer från DATABASEN (inte TMDb API)
+        -->
+        <section class="list-section">
+            <h2>❤️ Favoriter (@ViewBag.Favorites.Count filmer)</h2>
+            <div class="movie-grid">
+                <!--
+                    Razor if - Kontrollerar om listan är tom
+                    Visar användarvänligt meddelande om inga filmer finns
+                -->
+                @if (ViewBag.Favorites.Count == 0)
+                {
+                    <p class="empty-message">Inga favoriter ännu. Lägg till filmer från Discover!</p>
+                }
+                else
+                {
+                    <!--
+                        Razor foreach Loopar genom alla filmer i favoriter
+                        Hämtar data från Movie-objektet som kom från databasen
+                        
+                         Microsoft. (u.å.). 
+                    -->
+                    @foreach (var movie in ViewBag.Favorites)
+                    {
+                        <div class="movie-card">
+                            <!--
+                                String interpolation med @($"...")
+                                Kombinerar URL och PosterPath från databasen
+                                
+                                movie.PosterPath - Hämtat från Movies-tabellen i databasen
+                            -->
+                            <img src="@($"https://image.tmdb.org/t/p/w500{movie.PosterPath}")" 
+                                 alt="@movie.Title"
+                                 onerror="this.src='/images/placeholder.png'">
+                            
+                            <!-- Razor - Skriver ut värde direkt i HTML -->
+                            <h3>@movie.Title</h3>
+                            
+                            <!--
+                                movie.Rating kommer från databasen
+                            -->
+                            <p class="movie-info">⭐ @movie.Rating.ToString("0.0")</p>
+                            
+                            <!--
+                                Delete knapp med onclick som anropar JavaScript-funktion
+                                Skickar movie.TmdbId och 'favorites' som parametrar
+                            -->
+                            <button class="remove-btn" onclick="removeMovie(@movie.TmdbId, 'favorites')">
+                                🗑️ Ta bort
+                            </button>
+                        </div>
+                    }
+                }
+            </div>
+        </section>
+
+        <!-- Att se sektion -->
+        <section class="list-section">
+            <h2>👁️ Att Se (@ViewBag.Watchlist.Count filmer)</h2>
+            <div class="movie-grid">
+                @if (ViewBag.Watchlist.Count == 0)
+                {
+                    <p class="empty-message">Inga filmer i att-se-listan ännu.</p>
+                }
+                else
+                {
+                    @foreach (var movie in ViewBag.Watchlist)
+                    {
+                        <div class="movie-card">
+                            <img src="@($"https://image.tmdb.org/t/p/w500{movie.PosterPath}")" 
+                                 alt="@movie.Title"
+                                 onerror="this.src='/images/placeholder.png'">
+                            <h3>@movie.Title</h3>
+                            <p class="movie-info">⭐ @movie.Rating.ToString("0.0")</p>
+                            <button class="remove-btn" onclick="removeMovie(@movie.TmdbId, 'watchlist')">
+                                🗑️ Ta bort
+                            </button>
+                        </div>
+                    }
+                }
+            </div>
+        </section>
+
+        <!-- Sedda filmer sektion -->
+        <section class="list-section">
+            <h2>✅ Sedda Filmer (@ViewBag.Completed.Count filmer)</h2>
+            <div class="movie-grid">
+                @if (ViewBag.Completed.Count == 0)
+                {
+                    <p class="empty-message">Inga sedda filmer ännu.</p>
+                }
+                else
+                {
+                    @foreach (var movie in ViewBag.Completed)
+                    {
+                        <div class="movie-card">
+                            <img src="@($"https://image.tmdb.org/t/p/w500{movie.PosterPath}")" 
+                                 alt="@movie.Title"
+                                 onerror="this.src='/images/placeholder.png'">
+                            <h3>@movie.Title</h3>
+                            <p class="movie-info">⭐ @movie.Rating.ToString("0.0")</p>
+                            <button class="remove-btn" onclick="removeMovie(@movie.TmdbId, 'completed')">
+                                🗑️ Ta bort
+                            </button>
+                        </div>
+                    }
+                }
+            </div>
+        </section>
+
+        <!-- Tillbaka-knapp med asp-controller och asp-action Tag Helpers -->
+        <div class="back-button">
+            <a asp-controller="loggedin" asp-action="loggedin">
+                Tillbaka till Discover
+            </a>
+        </div>
+    </main>
+
+    <!--
+        Mozilla. (u.å.).
+    -->
+    <script>
+    /*
+      removeMovie - Tar bort en film från användarens lista
+     */
+    async function removeMovie(tmdbId, listType) {
+        // Confirm-dialog för att förhindra oavsiktliga borttagningar
+        if (!confirm('Vill du ta bort denna film från listan?')) {
+            return;
+        }
+
+        try {
+            /*
+             * Fetch POST-request med JSON-data
+             * 
+             * @ViewBag.Username - Razor-syntax inne i JavaScript
+             * Injicerar användarnamn från servern
+             */
+            const response = await fetch('/Movie/RemoveFromUserList', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    username: '@ViewBag.Username', // Från servern
+                    tmdbId: tmdbId,
+                    listType: listType
+                })
+            });
+
+            // Parse JSON-svar från backend
+            const result = await response.json();
+
+            if (result.success) {
+                alert('Film borttagen!');
+                // Ladda om sidan för att visa uppdaterade listor
+                location.reload();
+            } else {
+                alert(result.message);
+            }
+        } catch (error) {
+            console.error('Fel:', error);
+            alert('Kunde inte ta bort film.');
+        }
+    }
+    </script>
+</body>
+</html>

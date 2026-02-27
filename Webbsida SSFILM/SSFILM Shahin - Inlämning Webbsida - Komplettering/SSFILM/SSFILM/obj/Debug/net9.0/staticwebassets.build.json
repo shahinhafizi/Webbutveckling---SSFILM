@@ -1,0 +1,4205 @@
+{
+  "Version": 1,
+  "Hash": "nC8ZEWsdhKRco5JT+5nUnY6dnOmq+3E1ClAUvEqXQZk=",
+  "Source": "SSFILM",
+  "BasePath": "_content/SSFILM",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SSFILM\\wwwroot",
+      "Source": "SSFILM",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\0prrf8x5yq-fzh53uc16m.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "SSFILM#[.{fingerprint=fzh53uc16m}]?.styles.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "y2i6gyvx7l",
+      "Integrity": "9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ajcxqsq9c-i1sxcv0364.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "js/discover#[.{fingerprint=i1sxcv0364}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "omuyx0f3a7",
+      "Integrity": "cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ha4vcxunc-fzh53uc16m.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "SSFILM#[.{fingerprint=fzh53uc16m}]!.bundle.scp.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "y2i6gyvx7l",
+      "Integrity": "9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\a18tx6aukr-61n19gt1b8.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "favicon#[.{fingerprint=61n19gt1b8}]?.ico.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "nezsohjtde",
+      "Integrity": "wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\dr4lpbtvpm-wxlvu17nbd.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/site#[.{fingerprint=wxlvu17nbd}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "w64gmu72de",
+      "Integrity": "yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\gq1ax5xcl3-7inxzxswdk.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/hemsida#[.{fingerprint=7inxzxswdk}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hcsmxnsyc3",
+      "Integrity": "/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jb27s6bci8-hvhi5g5plv.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/loggedin#[.{fingerprint=hvhi5g5plv}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7uq3e1fg92",
+      "Integrity": "YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jznfcji4rz-e3xms3i3mr.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/mylists#[.{fingerprint=e3xms3i3mr}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "xxdu7rlo5a",
+      "Integrity": "61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\kzosit30fx-34303ti9f0.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/discover#[.{fingerprint=34303ti9f0}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "66f73jp00f",
+      "Integrity": "chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\m8215m2rg2-18iafw5t76.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/signup#[.{fingerprint=18iafw5t76}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "pmedyo9010",
+      "Integrity": "Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\v7byquvl9x-q5bh3zqxu1.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/login#[.{fingerprint=q5bh3zqxu1}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "mqvk486jqt",
+      "Integrity": "Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\viminu7wzk-7ktg6j7wuq.gz",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "js/site#[.{fingerprint=7ktg6j7wuq}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "9jqyskljye",
+      "Integrity": "1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "SSFILM#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "fzh53uc16m",
+      "Integrity": "tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "SSFILM#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "fzh53uc16m",
+      "Integrity": "tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\bilder\\ssfilmsbild.png",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "bilder/ssfilmsbild#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2lbabta730",
+      "Integrity": "2sccqGenJ2GxaLxIsiGcg90LmVfFn70Ra6qZSg5ERks=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\bilder\\ssfilmsbild.png"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/discover#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "34303ti9f0",
+      "Integrity": "w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\discover.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/hemsida#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7inxzxswdk",
+      "Integrity": "P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\hemsida.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/loggedin#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hvhi5g5plv",
+      "Integrity": "/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\loggedin.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/login#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q5bh3zqxu1",
+      "Integrity": "Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\login.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/mylists#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "e3xms3i3mr",
+      "Integrity": "CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\mylists.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/signup#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "18iafw5t76",
+      "Integrity": "PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\signup.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wxlvu17nbd",
+      "Integrity": "1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "favicon#[.{fingerprint}]?.ico",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "61n19gt1b8",
+      "Integrity": "Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "js/discover#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "i1sxcv0364",
+      "Integrity": "yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\discover.js"
+    },
+    {
+      "Identity": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js",
+      "SourceId": "SSFILM",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\",
+      "BasePath": "_content/SSFILM",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7ktg6j7wuq",
+      "Integrity": "WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "bilder/ssfilmsbild.2lbabta730.png",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\bilder\\ssfilmsbild.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "761251"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2sccqGenJ2GxaLxIsiGcg90LmVfFn70Ra6qZSg5ERks=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:40:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2lbabta730"
+        },
+        {
+          "Name": "label",
+          "Value": "bilder/ssfilmsbild.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2sccqGenJ2GxaLxIsiGcg90LmVfFn70Ra6qZSg5ERks="
+        }
+      ]
+    },
+    {
+      "Route": "bilder/ssfilmsbild.png",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\bilder\\ssfilmsbild.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "761251"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2sccqGenJ2GxaLxIsiGcg90LmVfFn70Ra6qZSg5ERks=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:40:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2sccqGenJ2GxaLxIsiGcg90LmVfFn70Ra6qZSg5ERks="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.34303ti9f0.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\kzosit30fx-34303ti9f0.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000977517107"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "34303ti9f0"
+        },
+        {
+          "Name": "label",
+          "Value": "css/discover.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.34303ti9f0.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3865"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "34303ti9f0"
+        },
+        {
+          "Name": "label",
+          "Value": "css/discover.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.34303ti9f0.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\kzosit30fx-34303ti9f0.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "34303ti9f0"
+        },
+        {
+          "Name": "label",
+          "Value": "css/discover.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\kzosit30fx-34303ti9f0.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000977517107"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3865"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-w+bPK1DrmbxSgGpxLmjUHalzKT9i7tCdIANbsWH2te4="
+        }
+      ]
+    },
+    {
+      "Route": "css/discover.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\kzosit30fx-34303ti9f0.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1022"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:09:47 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-chiv5uQ0f9Xm3PrLfuBwcIIxbhpYt5NhabWJrWTHH3M="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.7inxzxswdk.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\gq1ax5xcl3-7inxzxswdk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003257328990"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "306"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7inxzxswdk"
+        },
+        {
+          "Name": "label",
+          "Value": "css/hemsida.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.7inxzxswdk.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "663"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7inxzxswdk"
+        },
+        {
+          "Name": "label",
+          "Value": "css/hemsida.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.7inxzxswdk.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\gq1ax5xcl3-7inxzxswdk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "306"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7inxzxswdk"
+        },
+        {
+          "Name": "label",
+          "Value": "css/hemsida.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\gq1ax5xcl3-7inxzxswdk.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003257328990"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "306"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "663"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-P9wSTVqYzGsAbG8UhJY4bHIp6bJgV5qzRhbdAM/8WSI="
+        }
+      ]
+    },
+    {
+      "Route": "css/hemsida.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\gq1ax5xcl3-7inxzxswdk.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "306"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/wlLzFHuhqzoOrcwCKu/dGfuqI5LUlZW+lE5jgZ4+D8="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jb27s6bci8-hvhi5g5plv.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000782472613"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1277"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jb27s6bci8-hvhi5g5plv.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1277"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.hvhi5g5plv.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jb27s6bci8-hvhi5g5plv.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000782472613"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1277"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hvhi5g5plv"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loggedin.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.hvhi5g5plv.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hvhi5g5plv"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loggedin.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/R8IJX9bij8olZpn8oZhQqfBkK5iBz8qq/tnMy5gxmo="
+        }
+      ]
+    },
+    {
+      "Route": "css/loggedin.hvhi5g5plv.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jb27s6bci8-hvhi5g5plv.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1277"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:09:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hvhi5g5plv"
+        },
+        {
+          "Name": "label",
+          "Value": "css/loggedin.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YfMkIzu97T3YG2Sh/3f1tGLmXPlP0rb0zmHcAp2ufA4="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\v7byquvl9x-q5bh3zqxu1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002375296912"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "420"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1053"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\v7byquvl9x-q5bh3zqxu1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "420"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.q5bh3zqxu1.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\v7byquvl9x-q5bh3zqxu1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002375296912"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "420"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q5bh3zqxu1"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.q5bh3zqxu1.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1053"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q5bh3zqxu1"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Qn4yEGW1yE7Da5kU4LMzv+92jrZPJYsFsthralmMTLQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/login.q5bh3zqxu1.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\v7byquvl9x-q5bh3zqxu1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "420"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 15:32:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q5bh3zqxu1"
+        },
+        {
+          "Name": "label",
+          "Value": "css/login.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ul5OZajBwpPXJvZsBl7z0TuQ64kKFZRid1m13E/RioA="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jznfcji4rz-e3xms3i3mr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000976562500"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1023"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3442"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jznfcji4rz-e3xms3i3mr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1023"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.e3xms3i3mr.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jznfcji4rz-e3xms3i3mr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000976562500"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1023"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e3xms3i3mr"
+        },
+        {
+          "Name": "label",
+          "Value": "css/mylists.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.e3xms3i3mr.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3442"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e3xms3i3mr"
+        },
+        {
+          "Name": "label",
+          "Value": "css/mylists.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CrkZWV4iYoJ+YmuHco2jqnaqWmArtiJNoI38o5NvI+Y="
+        }
+      ]
+    },
+    {
+      "Route": "css/mylists.e3xms3i3mr.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\jznfcji4rz-e3xms3i3mr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1023"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 10:52:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e3xms3i3mr"
+        },
+        {
+          "Name": "label",
+          "Value": "css/mylists.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-61o4qeVA4cnK4fN6oxASPgoX5ClLzWBwoFQBDmTXKKA="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.18iafw5t76.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\m8215m2rg2-18iafw5t76.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002481389578"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "402"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "18iafw5t76"
+        },
+        {
+          "Name": "label",
+          "Value": "css/signup.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.18iafw5t76.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "18iafw5t76"
+        },
+        {
+          "Name": "label",
+          "Value": "css/signup.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.18iafw5t76.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\m8215m2rg2-18iafw5t76.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "402"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "18iafw5t76"
+        },
+        {
+          "Name": "label",
+          "Value": "css/signup.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\m8215m2rg2-18iafw5t76.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002481389578"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "402"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1133"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PwZMc0sGOinial+V8zfohL9ZxA6n9ulZzBe9ME6/PpM="
+        }
+      ]
+    },
+    {
+      "Route": "css/signup.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\m8215m2rg2-18iafw5t76.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "402"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 13:28:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ud2YdP0rmQpVs0AWF0N3G0esqJdxDUPOL7YrlvnygU4="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\dr4lpbtvpm-wxlvu17nbd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001067235859"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "936"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\dr4lpbtvpm-wxlvu17nbd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "936"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.wxlvu17nbd.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\dr4lpbtvpm-wxlvu17nbd.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001067235859"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "936"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wxlvu17nbd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.wxlvu17nbd.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2807"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wxlvu17nbd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1DLCOpf9ER9f6Pp/erzTd72txETNzZX0pn7gD9Pe3xk="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.wxlvu17nbd.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\dr4lpbtvpm-wxlvu17nbd.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "936"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 14:00:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wxlvu17nbd"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yIj2Xh1u4Wy66PCUyESjxUcRulgl7rm3VtHRasDaHgQ="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.61n19gt1b8.ico",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\a18tx6aukr-61n19gt1b8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000405022276"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2468"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "61n19gt1b8"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.61n19gt1b8.ico",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "61n19gt1b8"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.61n19gt1b8.ico.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\a18tx6aukr-61n19gt1b8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2468"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "61n19gt1b8"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\a18tx6aukr-61n19gt1b8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000405022276"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2468"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5430"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Jtxf9L+5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\a18tx6aukr-61n19gt1b8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2468"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 11 Oct 2025 14:14:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.i1sxcv0364.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ajcxqsq9c-i1sxcv0364.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000482160077"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2073"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i1sxcv0364"
+        },
+        {
+          "Name": "label",
+          "Value": "js/discover.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.i1sxcv0364.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i1sxcv0364"
+        },
+        {
+          "Name": "label",
+          "Value": "js/discover.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.i1sxcv0364.js.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ajcxqsq9c-i1sxcv0364.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2073"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "i1sxcv0364"
+        },
+        {
+          "Name": "label",
+          "Value": "js/discover.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ajcxqsq9c-i1sxcv0364.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000482160077"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2073"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yssJQpHijHHcfOSM2UsOMjC2AYafZkE2/1lv3rVzHrI="
+        }
+      ]
+    },
+    {
+      "Route": "js/discover.js.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ajcxqsq9c-i1sxcv0364.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2073"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 14 Oct 2025 10:00:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-cL/m8FIttgKQ1Zwj6gpPGbO8caLimi0QHniI+JSrNbM="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7ktg6j7wuq.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\viminu7wzk-7ktg6j7wuq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000257267816"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3886"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ktg6j7wuq"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7ktg6j7wuq.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14596"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ktg6j7wuq"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.7ktg6j7wuq.js.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\viminu7wzk-7ktg6j7wuq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3886"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ktg6j7wuq"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\viminu7wzk-7ktg6j7wuq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000257267816"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3886"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14596"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-WaQoTJkE+vmOMDhAtDHORY3M0NCIVSB3UApbkfGu4F0="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\viminu7wzk-7ktg6j7wuq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3886"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 06 Nov 2025 02:17:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1TagkNHbHA12aqWl+8oAKL/qZ067lzBbJToDr9t+WrU="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.bundle.scp.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ha4vcxunc-fzh53uc16m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001845018450"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.bundle.scp.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.bundle.scp.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ha4vcxunc-fzh53uc16m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.bundle.scp.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ha4vcxunc-fzh53uc16m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001845018450"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.bundle.scp.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.bundle.scp.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\9ha4vcxunc-fzh53uc16m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.bundle.scp.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.styles.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\0prrf8x5yq-fzh53uc16m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001845018450"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.styles.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.fzh53uc16m.styles.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\0prrf8x5yq-fzh53uc16m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fzh53uc16m"
+        },
+        {
+          "Name": "label",
+          "Value": "SSFILM.styles.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.styles.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\0prrf8x5yq-fzh53uc16m.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001845018450"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.styles.css",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\bundle\\SSFILM.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1124"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tfre6RR5L/v4KUOwiFaZCKkl7Oii4bDiShwjvB60AOs="
+        }
+      ]
+    },
+    {
+      "Route": "SSFILM.styles.css.gz",
+      "AssetFile": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\compressed\\0prrf8x5yq-fzh53uc16m.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "541"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 05 Nov 2025 17:41:19 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9lZDbV/a4X6RAswx/8LkuEsDBtOqQgm+5SNQYUR4mjQ="
+        }
+      ]
+    }
+  ]
+}

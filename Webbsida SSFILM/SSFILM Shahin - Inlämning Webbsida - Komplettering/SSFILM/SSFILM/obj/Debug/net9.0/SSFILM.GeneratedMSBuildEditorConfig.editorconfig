@@ -1,0 +1,73 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = SSFILM
+build_property.RootNamespace = SSFILM
+build_property.ProjectDir = C:\Users\shahi\RiderProjects\SSFILM Shahin - Inlämning Webbsida - Komplettering\SSFILM\SSFILM\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\shahi\RiderProjects\SSFILM Shahin - Inlämning Webbsida - Komplettering\SSFILM\SSFILM
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/discover/discover.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcZGlzY292ZXJcZGlzY292ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/loggedin/loggedin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbG9nZ2VkaW5cbG9nZ2VkaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/login/login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcbG9naW5cbG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/Mylists/Mylists.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTXlsaXN0c1xNeWxpc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/signup/signup.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3Ncc2lnbnVwXHNpZ251cC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shahi/RiderProjects/SSFILM Shahin - Inlämning Webbsida - Komplettering/SSFILM/SSFILM/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-1w2qtkeqlw

@@ -1,0 +1,147 @@
+:root {
+    /* Mozilla, (u.å.) */ 
+    /* CSS-variabler definierar färger och teman som kan återanvändas överallt */
+    --bg: #121212;
+    --panel: #1f1f1f;
+    --accent: #2b7cff;
+    --text: #ffffff;
+    --muted: #bdbdbd;
+}
+
+* {/* Grundinställning: nollställer marginaler och säkerställer likformig boxmodell */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Mozilla (u.å.) */
+    font-family: 'Times New Roman', Times, serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    align-self: center;
+}
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--accent);
+}
+.siteHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 71.2rem;
+    margin: -3px;
+    padding: 12px 16px;
+    background: var(--panel);
+    border-radius: 8px;
+}
+label {
+    font-size: 1.3rem;
+    color: var(--muted);
+
+    /* matcha input */
+    align-self: center;
+    width: 45rem;
+    text-align: left; /* gör så att texten hamnar längst till vänster */
+}
+.search {
+    display: flex;
+    gap: 8px;
+    margin: 18px auto;
+    width: 71.2rem;
+}
+.search input,
+.search select {
+    flex: 1;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #2a2a2a;
+    background: var(--panel);
+    color: var(--text);
+    max-width: 200rem;
+}
+
+.search button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    width: 5rem;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+}
+.bild {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 71.3rem;
+    padding: 20px 0;
+}
+/* Mozilla, (u.å.) */ 
+@media (max-width: 1024px) {
+    .siteHeader,
+    .search,
+    .bild {
+        width: 90%;
+        max-width: 900px;
+    }
+    .siteHeader {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .main-nav {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .siteHeader,
+    .search,
+    .bild {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+
+    }
+
+    .search {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .search input,
+    .search button {
+        width: 100%;
+        max-width: none;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .search button {
+        font-size: 1rem;
+    }
+
+    .bild {
+        width: 100%;
+        height: auto;
+    }
+}
+

@@ -1,0 +1,73 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\SSFILM.bundle.scp.css",
+      "PackagePath": "staticwebassets\\SSFILM.fzh53uc16m.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\bilder\\ssfilmsbild.png",
+      "PackagePath": "staticwebassets\\bilder\\ssfilmsbild.png"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\discover.css",
+      "PackagePath": "staticwebassets\\css\\discover.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\hemsida.css",
+      "PackagePath": "staticwebassets\\css\\hemsida.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\loggedin.css",
+      "PackagePath": "staticwebassets\\css\\loggedin.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\login.css",
+      "PackagePath": "staticwebassets\\css\\login.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\mylists.css",
+      "PackagePath": "staticwebassets\\css\\mylists.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\signup.css",
+      "PackagePath": "staticwebassets\\css\\signup.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\discover.js",
+      "PackagePath": "staticwebassets\\js\\discover.js"
+    },
+    {
+      "Id": "C:\\Users\\shahi\\RiderProjects\\SSFILM Shahin - Inlämning Webbsida - Komplettering\\SSFILM\\SSFILM\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.SSFILM.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.SSFILM.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.SSFILM.props",
+      "PackagePath": "build\\SSFILM.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.SSFILM.props",
+      "PackagePath": "buildMultiTargeting\\SSFILM.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.SSFILM.props",
+      "PackagePath": "buildTransitive\\SSFILM.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
